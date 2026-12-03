@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "468274037237",
+    "project_id": "studypulse-sabri",
+    "storage_bucket": "studypulse-sabri.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468274037237:android:a65581a579afef3084a0bc",
+        "android_client_info": {
+          "package_name": "com.studypulse.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB12i4g7R4L7kGEInXXtJLI5tjpO8rBoLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
